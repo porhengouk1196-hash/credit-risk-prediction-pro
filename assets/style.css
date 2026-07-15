@@ -1,0 +1,145 @@
+/* ============================================================
+   Credit Risk Prediction System — Banking Decision Support Theme
+     Navy Blue   #0A2342  -> sidebar, headers, primary text
+     White       #FFFFFF  -> card fill
+     Gold        #D4AF37  -> single accent (buttons, highlights)
+     Light Grey  #F5F7FA  -> page background
+   No animations / transitions are used anywhere in this file.
+   ============================================================ */
+
+:root {
+    --navy: #0A2342;
+    --white: #FFFFFF;
+    --gold: #D4AF37;
+    --bg: #F5F7FA;
+    --border: #E3E7ED;
+    --text-muted: #64748B;
+    --red: #C0392B;
+    --red-bg: #FDECEA;
+    --amber: #B7791F;
+    --amber-bg: #FEF3D9;
+    --green: #1E7A46;
+    --green-bg: #E7F5EC;
+}
+
+.stApp {
+    background-color: var(--bg);
+}
+
+.block-container {
+    padding-top: 1.6rem;
+    padding-bottom: 2rem;
+    max-width: 1300px;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: var(--navy);
+}
+section[data-testid="stSidebar"] * {
+    color: var(--white) !important;
+}
+section[data-testid="stSidebar"] hr {
+    border-color: rgba(255,255,255,0.15);
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: var(--navy) !important;
+    font-weight: 700 !important;
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: var(--navy);
+    color: var(--white);
+    border: 1px solid var(--navy);
+    border-radius: 6px;
+    font-weight: 600;
+    padding: 0.6rem 1.5rem;
+}
+.stButton > button:hover {
+    background-color: var(--gold);
+    border-color: var(--gold);
+    color: var(--navy);
+}
+
+/* Generic content card */
+.card {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.4rem 1.6rem;
+    margin-bottom: 1.1rem;
+    box-shadow: 0 2px 10px rgba(10, 35, 66, 0.06);
+}
+
+.section-label {
+    color: var(--navy);
+    font-weight: 700;
+    font-size: 1.02rem;
+    margin-bottom: 0.9rem;
+}
+
+/* Metric result cards */
+.metric-card {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.3rem 1rem;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(10, 35, 66, 0.06);
+}
+.metric-card .label {
+    font-size: 0.78rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 0.5rem;
+}
+.metric-card .value {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: var(--navy);
+}
+.metric-card .value.risk-low { color: var(--green); }
+.metric-card .value.risk-medium { color: var(--amber); }
+.metric-card .value.risk-high { color: var(--red); }
+.metric-card .sub {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-top: 0.3rem;
+}
+
+/* Recommendation badge */
+.badge {
+    display: inline-block;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+.badge-approve { background-color: var(--green-bg); color: var(--green); }
+.badge-review  { background-color: var(--amber-bg); color: var(--amber); }
+.badge-reject  { background-color: var(--red-bg); color: var(--red); }
+
+/* Insight rows */
+.insight-row {
+    padding: 0.55rem 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.92rem;
+    color: var(--navy);
+}
+.insight-row:last-child { border-bottom: none; }
+
+/* Sidebar model info box */
+.sidebar-info {
+    background-color: rgba(255,255,255,0.06);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+/* Muted caption */
+.muted { color: var(--text-muted); font-size: 0.85rem; }
